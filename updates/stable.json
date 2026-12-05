@@ -1,0 +1,9 @@
+{
+  "latest_version": "2.1.2",
+  "minimum_version": "0.0.0",
+  "critical": false,
+  "message": "2.1.2: Guild completa, Auto Cast e melhorias de estabilidade.",
+  "download_url": "https://pokeidlebot.netlify.app/updates/releases/PokeIdleBot-2.1.2.zip",
+  "sha256": "94589c900d1d88109d8297bc30a1f565490dcb4ec47677ceeef7cf59b1ea377b",
+  "asset_name": "light_bot_ws.exe"
+}
